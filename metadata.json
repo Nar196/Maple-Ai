@@ -1,0 +1,8 @@
+{
+  "name": "MAPLE AI",
+  "description": "Mapping Adaptive Personalized Learning Ecosystem - An AI-driven platform bridging education and employment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

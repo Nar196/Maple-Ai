@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "UserRegistration": {
+      "title": "UserRegistration",
+      "description": "User custom learning profile, skills list, and assigned study course modules",
+      "type": "object",
+      "properties": {
+        "profile": {
+          "type": "object",
+          "description": "The user demographic profile and background details"
+        },
+        "skills": {
+          "type": "array",
+          "description": "List of current and baseline skill tracking parameters"
+        },
+        "courses": {
+          "type": "array",
+          "description": "Selected or recommended study modules and syllabus syllabus"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last updated timestamp"
+        }
+      },
+      "required": ["profile", "skills", "courses", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserRegistration",
+      "description": "Self-managed educational profiles matched to their UID"
+    }
+  }
+}

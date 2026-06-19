@@ -1,0 +1,38 @@
+/* Custom Global Styles for MAPLE AI */
+
+/* Print workflow styled for a flawless vector resume layout */
+@media print {
+  /* Hide the rest of the application ecosystem entirely during print */
+  body, html {
+    background: white !important;
+    color: black !important;
+    height: auto !important;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* Make only the resume container visible and expand to the page boundaries */
+  .print-resume-container, .print-resume-container * {
+    visibility: visible !important;
+  }
+
+  .print-resume-container {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 1.5cm !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+
+  /* Prevent showing ugly URL links in browsers */
+  a[href]:after {
+    content: none !important;
+  }
+}
